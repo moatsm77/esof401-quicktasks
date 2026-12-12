@@ -1,0 +1,17 @@
+esof401-quicktasks/
+├── .github/
+│   └── workflows/
+│       └── ci.yml
+├── public/
+│   ├── index.html
+│   ├── style.css
+│   └── app.js
+├── test/
+│   └── app.test.js
+├── Dockerfile
+├── docker-compose.yml
+├── prometheus.yml
+├── promtail-config.yml
+├── package.json
+├── server.js
+└── README.md

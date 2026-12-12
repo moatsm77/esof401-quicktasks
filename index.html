@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickTasks - ALMOTASEMBELLAH KELANY</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>QuickTasks</h1>
+      <p class="subtitle">ESOF401 Project | ALMOTASEMBELLAH KELANY (20222022800)</p>
+      <span id="health-badge" class="badge">Checking status...</span>
+    </header>
+
+    <form id="task-form">
+      <input type="text" id="task-input" placeholder="Add a new task..." required />
+      <button type="submit">Add</button>
+    </form>
+
+    <ul id="task-list"></ul>
+
+    <div class="actions">
+      <button id="test-error-btn" class="danger">Trigger Test Error (500)</button>
+      <a href="/metrics" target="_blank" class="link-btn">View /metrics</a>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

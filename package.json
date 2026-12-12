@@ -1,0 +1,14 @@
+{
+  "name": "esof401-quicktasks",
+  "version": "1.0.0",
+  "description": "ESOF401 Final Project - QuickTasks App by ALMOTASEMBELLAH KELANY (20222022800)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/app.test.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "prom-client": "^15.1.0"
+  }
+}
